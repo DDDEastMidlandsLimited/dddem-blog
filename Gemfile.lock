@@ -80,7 +80,7 @@ GEM
       safe_yaml (~> 1.0)
       terminal-table (>= 1.8, < 4.0)
       webrick (~> 1.7)
-    jekyll-bookshop (3.19.0)
+    jekyll-bookshop (3.20.0)
       dry-inflector (>= 0.1, < 1.0)
       jekyll (>= 3.7, < 5.0)
     jekyll-feed (0.18.0)
@@ -181,7 +181,7 @@ PLATFORMS
 DEPENDENCIES
   cloudcannon-jekyll (~> 4.1)
   jekyll (= 4.4.1)
-  jekyll-bookshop (= 3.19.0)
+  jekyll-bookshop (= 3.20.0)
   jekyll-feed
   jekyll-pagebreak (~> 0.9)
   jekyll-sitemap
